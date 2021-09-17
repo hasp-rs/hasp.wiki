@@ -7,7 +7,7 @@ As part of publishing a binary crate to `crates.io`, `hasp` will:
   * TODO: provide a `hasp build-release` command for this? need to handle different feature sets, etc
 * in a separate job, download the artifacts, then create a `hasp` metadata file containing:
   * the name of the file
-  * the platforms it runs on (anything supported by [`target-spec`](https://docs.rs/target-spec/))
+  * the platforms it runs on (will support both target triples and `cfg()` expressions, basically anything supported by [`target-spec`](https://docs.rs/target-spec/))
   * a hash of the file
   * where it can be downloaded from
   * the binaries it installs
