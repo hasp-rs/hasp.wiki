@@ -4,4 +4,4 @@
   * The library interface SHOULD be kept as small as possible (possibly just one or two functions) to avoid downstream consumers depending on the details.
   * Since CLIs tend to change less often than libraries, breaking changes are expected to happen more rarely. In general, an append-only CLI model is RECOMMENDED.
 * Obsolete commands MAY be deprecated, following the same rules as semver (must require at least a minor version bump for non-0.x versions). Deprecated commands MUST NOT be removed in a non-breaking version.
-* Experimental commands MAY be added via a clearly-documented --experimental flag or environment variable.
+* Experimental commands or options MAY be added via a clearly-documented --experimental flag or environment variable. These commands will not be considered part of the public API and may be changed at will.
