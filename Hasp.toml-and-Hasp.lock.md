@@ -28,7 +28,7 @@ bat = { version = ">=0.18.3", optional = true }
 [binary-profiles]
 # The `dep:` syntax from Cargo's namespaced features is always required.
 dev = ["dep:bat"]
-# TODO: also support binary dep features? ugh, maybe
+# TODO: also support binary dep features? ugh, maybe, will figure this one out later.
 ```
 
 ## `Hasp.lock`
