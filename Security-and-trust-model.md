@@ -31,7 +31,7 @@ When downloading binaries, `hasp` will:
 A user may choose to not rely on cached artifacts and instead build them locally. An option `--build-locally` will be provided for that, with three values:
 * `always`: always build locally
 * `auto`: default behavior described above
-* `never`: if a cached binary isn't available, do not build it
+* `never`: if a cached binary isn't available, fail
 
 ## Future directions
 
