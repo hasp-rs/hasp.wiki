@@ -17,7 +17,7 @@ As part of publishing a binary crate to `crates.io`, `hasp` will:
 When downloading binaries, `hasp` will:
 * first, fetch the crate using `cargo`
 * look at the `hasp` metadata
-* if binary artifacts are available, download them from there
+* if binary artifacts are available on the current platform, download them from there
 * if binary artifacts are not available, build them from `cargo`
 
 ### Guarantees this provides
