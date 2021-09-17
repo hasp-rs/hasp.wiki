@@ -35,4 +35,4 @@ A user may choose to not rely on cached artifacts and instead build them locally
 
 ## Future directions
 
-In the future it would be cool to have a build queue that builds binaries after downloading them from crates.io. That is a *significant* amount of work to create and harden, so we're not going to try and do it for a while.
+In the future it would be cool to have a build queue that builds binaries after downloading them from crates.io. That is a *significant* amount of work to create and harden, so we're not going to try and do it for a while. Externalizing the costs of this onto crate authors seems reasonable for now -- we will provide templates and scripts to make it as easy as possible.
