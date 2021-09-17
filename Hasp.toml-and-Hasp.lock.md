@@ -21,6 +21,7 @@ In the future, `hasp` may also add support for optional dependencies.
 ```toml
 [binary-dependencies]
 bat = { version = ">=0.18.3", optional = true }
+ripgrep = { version = "13", optional = true }
 
 # Format is similar to Cargo.toml's [features], except this is called [profiles] because it is stateful.
 # (The state will be maintained in `.hasp/settings.toml`, similar to rustup.)
@@ -28,6 +29,8 @@ bat = { version = ">=0.18.3", optional = true }
 [binary-profiles]
 # The `dep:` syntax from Cargo's namespaced features is always required.
 dev = ["dep:bat"]
+dev-complete = ["dev", "dep:ripgrep"]
+
 # TODO: also support binary dep features? ugh, maybe, will figure this one out later.
 ```
 
