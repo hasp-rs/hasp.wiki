@@ -21,9 +21,9 @@ TODO
 
 TODO: state will be stored in `.hasp/settings.toml`.
 
-## Hasp.lock and Hasp.toml
+## Hasp.toml and Hasp.lock
 
-See [[Hasp.lock and Hasp.toml]] for more.
+See [[Hasp.toml and Hasp.lock]] for more.
 
 ## Default version
 
