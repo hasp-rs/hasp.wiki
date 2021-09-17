@@ -9,6 +9,7 @@ cargo-x = "0.4"
 # will cause ripgrep to be built with `pcre2`
 ripgrep = { version = "13", features = ["pcre2"] }
 
+# This also supports `cfg()` syntax through target-spec
 [target.x86_64-unknown-linux-gnu.binary-dependencies]
 linux-tool = "0.1"
 ```
