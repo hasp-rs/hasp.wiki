@@ -45,3 +45,5 @@ checksum = "..."
 ```
 
 `Hasp.lock` may be checked in or may be left floating -- downstream projects are free to make a case-by-case decision.
+
+TODO: add support for unpinned versions? Some binaries may be pinned and others not, could use a `Hasp.unpinned.toml` file for this.
