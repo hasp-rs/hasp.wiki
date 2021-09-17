@@ -1,4 +1,4 @@
-`hasp` will expect binaries to follow [semantic versioning](https://semver.org/), with the following special rules:
+`hasp` will expect binaries uploaded to `crates.io` to follow [semantic versioning](https://semver.org/), with the following special rules:
 
 * **The public API MUST consist of the command-line interface.** What is exposed at the library level is not relevant to `hasp`.
   * However, it is recommended to keep the library interface as small as possible (possibly just one or two functions) to avoid downstream consumers depending on the details.
