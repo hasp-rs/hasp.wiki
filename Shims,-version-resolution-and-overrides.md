@@ -7,7 +7,7 @@ Version resolution will follow [the same rules as `rustup`](https://rust-lang.gi
 4. `Hasp.lock` and `Hasp.toml`
 5. The default version selected.
 
-`hasp show`, `hasp toolchain list` and `hasp which` will work like the `rustup` commands.
+`hasp show`, `hasp toolchain list` and `hasp which` will work like the corresponding `rustup` commands.
 
 ## Command-line overrides
 
