@@ -33,6 +33,10 @@ A user may choose to not rely on cached artifacts and instead build them locally
 * `auto`: default behavior described above
 * `never`: if a cached binary isn't available, fail
 
+## Reporting vulnerabilities
+
+TODO
+
 ## Future directions
 
 In the future it would be cool to have a build queue that builds binaries after downloading them from crates.io. That is a *significant* amount of work to create and harden, so `hasp` is not going to try and do it for a while. Externalizing the costs of this onto crate authors seems reasonable for now -- `hasp` will provide templates and scripts to make it as easy as possible.
