@@ -16,7 +16,7 @@ linux-tool = "0.1"
 
 The `version` field uses semantic versioning, with behavior similar to Cargo. For more, see [[Semantic versioning for binaries]]. Specifiers like `version = "*"` or `version = ">=13"` may be used.
 
-In the future, `hasp` may also add support for optional dependencies. `hasp` will NOT support any sort of dependency resolution -- binaries are expected to be self-contained.
+In the future, `hasp` may also add support for optional dependencies.
 
 ```toml
 [binary-dependencies]
