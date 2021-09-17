@@ -21,7 +21,8 @@ In the future, `hasp` may also add support for optional dependencies. `hasp` wil
 [binary-dependencies]
 bat = { version = ">=0.18.3", optional = true }
 
-# Format is similar to Cargo.toml's [features], except this is called [profiles] because it is stateful. (The state will be maintained in `.hasp/settings.toml`, similar to rustup.)
+# Format is similar to Cargo.toml's [features], except this is called [profiles] because it is stateful.
+# (The state will be maintained in `.hasp/settings.toml`, similar to rustup.)
 
 [binary-profiles]
 dev = ["bat"]
