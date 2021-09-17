@@ -16,7 +16,7 @@ linux-tool = "0.1"
 
 The `version` field uses semantic versioning, with behavior similar to Cargo. For more, see [[Semantic versioning for binaries]]. Specifiers like `version = "*"` or `version = ">=13"` may be used.
 
-In the future, `hasp` may also add support for optional dependencies. TODO: look at Cargo namespaced deps.
+In the future, `hasp` may also add support for optional dependencies.
 
 ```toml
 [binary-dependencies]
@@ -26,7 +26,9 @@ bat = { version = ">=0.18.3", optional = true }
 # (The state will be maintained in `.hasp/settings.toml`, similar to rustup.)
 
 [binary-profiles]
-dev = ["bat"]
+# The `dep:` syntax from Cargo's namespaced features is always required.
+dev = ["dep:bat"]
+# TODO: also support binary dep features? ugh, maybe
 ```
 
 ## `Hasp.lock`
